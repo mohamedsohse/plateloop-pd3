@@ -1,0 +1,51 @@
+<!-- Author: Zain Islam Abdelwahab | ID: 19004916 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlateLoop — Search and Filter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="search">
+  <div class="phone-frame">
+    <header class="sub-header">
+      <a href="index.html" class="back-title">
+        <span>&lsaquo;</span>
+        <span>Search and Filter</span>
+      </a>
+      <a href="cart.html" class="header-cart-btn" aria-label="Cart">
+        &#128722;
+        <span class="badge cart-count-badge">0</span>
+      </a>
+    </header>
+
+    <main class="main-area">
+      <div class="search-bar">
+        <input type="text" id="search-page-input" class="search-input" placeholder="Search meals...">
+        <button type="button" id="search-page-btn" class="btn-accent">Search</button>
+        <button type="button" id="search-clear-btn" class="btn-clear">Clear</button>
+      </div>
+
+      <div id="category-bar" class="pills-row">
+        <button type="button" class="pill-btn active" data-category="All">All</button>
+        <button type="button" class="pill-btn" data-category="Pizzas">Pizzas</button>
+        <button type="button" class="pill-btn" data-category="Burgers">Burgers</button>
+        <button type="button" class="pill-btn" data-category="Salads">Salads</button>
+        <button type="button" class="pill-btn" data-category="Pasta">Pasta</button>
+        <button type="button" class="pill-btn" data-category="Rice">Rice</button>
+      </div>
+
+      <p id="search-count" class="count-label">0 meals found</p>
+      <section id="search-results" class="stack-list"></section>
+    </main>
+
+    <footer class="credit-note">
+      Mohamed Hussien Hassan Mohamed (19005030) &bull; BINF 301 PD3
+    </footer>
+  </div>
+
+  <div id="toast-msg" class="toast-bar">Added to cart</div>
+  <script src="app.js"></script>
+</body>
+</html>

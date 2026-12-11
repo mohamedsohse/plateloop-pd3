@@ -1,0 +1,37 @@
+<!-- Author: Zain Islam Abdelwahab | ID: 19004916 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlateLoop — Your Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <div class="phone-frame">
+    <header class="sub-header">
+      <a href="search.html" class="back-title">
+        <span>&lsaquo;</span>
+        <span>Your Cart</span>
+      </a>
+      <a href="index.html" style="text-decoration:none; color:#c84b26; font-size:13px; font-weight:700;">Home</a>
+    </header>
+
+    <main class="main-area">
+      <p id="cart-count-label" class="count-label">0 items</p>
+      <section id="cart-list" class="stack-list"></section>
+    </main>
+
+    <footer class="cart-bottom">
+      <div>
+        <div class="total-caption">Total</div>
+        <div id="cart-total" class="total-val">0 EGP</div>
+      </div>
+      <button type="button" id="checkout-btn" class="btn-accent btn-checkout">Checkout</button>
+    </footer>
+  </div>
+
+  <div id="toast-msg" class="toast-bar">Order confirmed</div>
+  <script src="app.js"></script>
+</body>
+</html>
