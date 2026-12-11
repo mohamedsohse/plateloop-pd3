@@ -1,0 +1,56 @@
+<!-- Author: Mohamed Hussien Hassan Mohamed | ID: 19005030 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlateLoop — Homepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="phone-frame">
+    <header class="top-nav">
+      <a href="index.html" class="brand-link">
+        <span class="brand-mark">P</span>
+        <span>PlateLoop</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="search.html">Search and filter</a>
+        <a href="cart.html">Cart <span class="badge cart-count-badge">0</span></a>
+      </nav>
+    </header>
+
+    <main class="main-area">
+      <section class="hero">
+        <h1>Everyday meals,<br>clear prices.</h1>
+        <p>Find a meal, add it, see your total.</p>
+      </section>
+
+      <form id="home-search-form" class="search-bar">
+        <input type="text" id="home-search-input" class="search-input" placeholder="Search meals, e.g. Burger, Fries">
+        <button type="submit" class="btn-accent">Search</button>
+      </form>
+
+      <section class="special-box" aria-label="Live API Special">
+        <img id="special-img" src="" alt="Chef Special">
+        <div class="special-text">
+          <div class="special-label">Live API Special</div>
+          <div id="special-title" class="special-name">Loading special...</div>
+          <div id="special-meta" class="special-sub">TheMealDB API</div>
+        </div>
+        <button type="button" id="special-btn" class="btn-mini">New</button>
+      </section>
+
+      <section id="home-meals-grid" class="grid-2col"></section>
+    </main>
+
+    <footer class="credit-note">
+      Mohamed Hussien Hassan Mohamed (19005030) &bull; BINF 301 PD3
+    </footer>
+  </div>
+
+  <div id="toast-msg" class="toast-bar">Added to cart</div>
+  <script src="app.js"></script>
+</body>
+</html>
